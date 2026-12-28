@@ -1,3 +1,4 @@
+import { ApiConsole } from "./ApiConsole";
 import { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { request } from "./api";
@@ -75,6 +76,7 @@ function App() {
           </button>
         </article>
       ))}
+      <ApiConsole endpoint={endpoint} />
     </main>
   );
 }
