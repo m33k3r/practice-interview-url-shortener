@@ -10,13 +10,5 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_01_01_000000) do
-  create_table "links", force: :cascade do |t|
-    t.string "code", null: false
-    t.string "destination", null: false
-    t.integer "visits", null: false
-    t.boolean "enabled", null: false
-    t.datetime "created_at", null: false
-    t.datetime "updated_at", null: false
-  end
+ActiveRecord::Schema[8.1].define(version: 0) do
 end

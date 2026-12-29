@@ -1,0 +1,4 @@
+id,code,destination,visits,enabled
+1,docs,https://guides.rubyonrails.org/,12,false
+2,ui,https://example.invalid/,5,true
+4,handbook,https://www.typescriptlang.org/,2,false
