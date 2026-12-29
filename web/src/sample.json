@@ -1,0 +1,5 @@
+[
+  {"id": 1, "code": "docs", "destination": "https://guides.rubyonrails.org/", "visits": 12, "enabled": true},
+  {"id": 2, "code": "ui", "destination": "https://react.dev/", "visits": 5, "enabled": true},
+  {"id": 3, "code": "types", "destination": "https://www.typescriptlang.org/", "visits": 2, "enabled": false}
+]

@@ -1,0 +1,4 @@
+id,code,destination,visits,enabled
+1,docs,https://guides.rubyonrails.org/,12,true
+2,ui,https://react.dev/,5,true
+3,types,https://www.typescriptlang.org/,2,false
